@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — EPO Núm. 05</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+
+<div class="sticky-top">
+<header>
+  <div class="header-left">
+    <div class="header-logo">
+      <svg viewBox="0 0 52 52" width="52" height="52" xmlns="http://www.w3.org/2000/svg">
+          <!-- Phoenix body -->
+          <ellipse cx="26" cy="30" rx="7" ry="9" fill="#888"/>
+          <!-- Wings -->
+          <path d="M19 28 Q10 18 4 24 Q9 26 12 31 Q15 29 19 30Z" fill="#555"/>
+          <path d="M33 28 Q42 18 48 24 Q43 26 40 31 Q37 29 33 30Z" fill="#555"/>
+          <!-- Tail feathers -->
+          <path d="M22 38 Q20 46 16 50 Q22 44 26 46 Q30 44 36 50 Q32 46 30 38Z" fill="#666"/>
+          <!-- Neck/head -->
+          <ellipse cx="26" cy="20" rx="5" ry="5" fill="#888"/>
+          <!-- Beak -->
+          <path d="M26 18 L30 20 L26 22Z" fill="#444"/>
+          <!-- Eye -->
+          <circle cx="24" cy="19" r="1.2" fill="#ccc"/>
+          <!-- Crest feathers (flame) -->
+          <path d="M24 15 Q22 8 25 5 Q26 10 26 14Z" fill="#aaa"/>
+          <path d="M26 14 Q26 6 28 3 Q29 9 27 14Z" fill="#999"/>
+          <path d="M23 15 Q19 9 21 5 Q23 10 24 15Z" fill="#bbb"/>
+          <path d="M29 15 Q33 9 31 5 Q29 10 28 15Z" fill="#bbb"/>
+        </svg>
+    </div>
+    <div>
+      <h1>Escuela Preparatoria Oficial Núm. 05</h1>
+      <p>Almoloya de Juárez &nbsp;|&nbsp; Repositorio Digital Educativo</p>
+    </div>
+  </div>
+  <div class="header-right">
+    <div>
+      <span>Proyecto PAEC</span>
+      <strong>Repositorio comunitario de conocimientos básicos</strong>
+    </div>
+    <div class="repo-icon">📚</div>
+  </div>
+</header>
+<nav>
+  <a href="index.html">INICIO</a>
+  <a href="paec.html">PROYECTO PAEC</a>
+  <a href="pensamiento.html">PENSAMIENTO MATEMÁTICO</a>
+  <a href="comprension.html">COMPRENSIÓN LECTORA</a>
+  <a href="contacto.html" class="active">CONTACTO</a>
+</nav>
+</div>
+
+<div class="contacto-wrap">
+    <h2>Contacto</h2>
+
+    <div class="contacto-grid">
+
+      <!-- Información institucional -->
+      <div class="contacto-card">
+        <h3>Información institucional</h3>
+        <strong>Correo institucional:</strong>
+        <p><a href="mailto:arzateiker19@gmail.com" style="color:#555;">arzateiker19@gmail.com</a></p>
+        <br>
+        <strong>Docentes responsables:</strong>
+        <p>Academia de tercer grado</p>
+      </div>
+
+      <!-- Redes sociales -->
+      <div class="contacto-card">
+        <h3>Redes sociales</h3>
+        <a class="fb-btn" href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+      </div>
+
+      <!-- Ubicación -->
+      <div class="contacto-card">
+        <h3>Ubicación</h3>
+        <p>Almoloya de Juárez, Estado de México</p>
+        <iframe
+          class="map-frame"
+          src="https://maps.google.com/maps?q=Escuela+Preparatoria+Oficial+Num+5+Almoloya+de+Juarez&output=embed&z=15"
+          allowfullscreen loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <a class="map-link" href="https://maps.app.goo.gl/wFpYxJzWuf2yujUS6" target="_blank" rel="noopener">📍 Ver en Google Maps</a>
+      </div>
+
+    </div>
+
+    <!-- Formulario de contacto -->
+    <div class="contacto-form-wrap">
+      <h3>Formulario de contacto</h3>
+      <input  class="form-field" type="text"  placeholder="Nombre">
+      <input  class="form-field" type="email" placeholder="Correo electrónico">
+      <textarea class="form-field" placeholder="Escribe tu mensaje"></textarea>
+      <button class="form-submit" onclick="submitForm()">Enviar</button>
+      <p class="form-ok" id="form-ok">✅ ¡Mensaje enviado! Nos pondremos en contacto contigo pronto.</p>
+    </div>
+  </div>
+
+<footer>
+    <div class="footer-inner">
+      <p class="footer-team">Equipo: <strong>"Los Lic"</strong></p>
+      <p>Docente responsable: <strong>Juan Miranda Reyes</strong></p>
+      <p>Sexto semestre Generación 2023-2026 &nbsp;|&nbsp; Mayo 2026</p>
+      <p><a href="#">📘 Facebook</a></p>
+      <p style="font-size:0.72rem;margin-top:4px;">© Escuela Preparatoria Oficial Núm. 05</p>
+    </div>
+  </footer>
+
+<script>
+function submitForm() {
+  document.getElementById('form-ok').style.display = 'block';
+  setTimeout(() => { document.getElementById('form-ok').style.display = 'none'; }, 4000);
+}
+</script>
+
+</body>
+</html>
